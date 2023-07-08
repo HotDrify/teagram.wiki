@@ -1,0 +1,35 @@
+# Database
+работа с базой данных teagram
+
+## database.db
+метод для работы с базой данных.
+```python
+from .. import database
+_db = database.Database # выводит JSON
+```
+## get
+_db.get(name: str, key: KT, default: VT = None)
+функция для получения данных с базы данных
+
+```python
+from .. import database
+_db = database.Database
+_db.get("NAME", "KEY", None)
+```
+## save_data
+функция для сохранения базы данных в чат.
+_db.save_data()
+```python
+from .. import database
+_db = database.Database
+_db.save_data()
+```
+
+## get_data
+функция для получения данных по id сообщения.
+_db.get_data(message_id: int)
+```python
+from .. import database
+_db = database.Database
+_db.get_data(123)
+```
