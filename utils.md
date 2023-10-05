@@ -52,7 +52,8 @@ await utils.get_display_name(entity)
 получить данные о потреблении оперативной памяти.
 ```python
 from .. import utils
-await utils.get_ram()```
+await utils.get_ram()
+```
 ## get_cpu
 получить данные о потреблении процессора.
 ```python
